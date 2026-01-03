@@ -1,6 +1,6 @@
 const data = {}
 if (!data)
-    console.log(" Data 3");
+    console.log(" Data 2");
 
 
     
